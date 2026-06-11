@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Example Revision="12.00.0587" Name="DmrContextViewer" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../.schema/example_restriction.xsd">
+  <Categories>
+    <Category Name="Overview">
+      <Category Name="Advanced">
+        <Category Name="Processing"/>
+      </Category>
+    </Category>
+    <Category Name="Industries">
+    </Category>
+    <Category Name="Applications">
+      <Category Name="Reading"/>
+    </Category>
+    <Category Name="Modules">
+      <Category Name="Image Processing"/>
+      <Category Name="SureDotOCR®"/>
+    </Category>
+    <Category Name="What's New">
+      <Category Name="Older"/>
+    </Category>
+  </Categories>
+  <Description>
+    This example inquires and display the settings and the fonts of an interactively restored Dot Matrix Reader (SureDotOCR®) context.
+  </Description>
+  <Languages>
+    <Language Linux="Classic" Windows="Classic">C++</Language>
+  </Languages>
+  <Functions>
+    <Function>MappAlloc</Function>
+    <Function>MappFree</Function>
+    <Function>MdmrFree</Function>
+    <Function>MdmrInquire</Function>
+    <Function>MdmrInquireFont</Function>
+    <Function>MdmrInquireStringModel</Function>
+    <Function>MdmrInquireFont</Function>
+    <Function>MdmrRestore</Function>
+    <Function>MsysAlloc</Function>
+    <Function>MsysFree</Function>
+  </Functions>
+  <Licenses>
+     <License>Advanced OCR</License>
+  </Licenses>
+  <Notes>
+    <Note>Console-based utility</Note>
+    <Note>Requires read-write access</Note>
+    <Note>Example might not be compatible with older compilers</Note>
+  </Notes>
+  <Keywords>
+    <Keyword>Optical character recognition</Keyword>
+    <Keyword>Dot Matrix</Keyword>
+    <Keyword>SureDotOCR®</Keyword>
+  </Keywords>
+</Example>
